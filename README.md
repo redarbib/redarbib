@@ -8,9 +8,9 @@ Ik volg de mbo-opleiding Software Developer (niveau 4). Ik bouw graag software d
 
 ## Praktijkervaring
 
-- **Mul** — Ik bouwde in CakePHP een herbruikbare module voor verschillende soorten exports, loste bugs op en verbeterde bestaande code.
-- **Lettow Studios** — Ik werkte aan WordPress- en WooCommerce-webshops. Ik schreef een webscraper voor productinformatie en maakte productgegevens klaar voor grootschalige imports.
-- **JP van Eesteren** — Ik controleerde bedrijfsgegevens aan de hand van KVK-informatie en corrigeerde dubbele of verouderde relaties in het CRM.
+- **Mul** Ik bouwde in CakePHP een herbruikbare module voor verschillende soorten exports, loste bugs op en verbeterde bestaande code.
+- **Lettow Studios** Ik werkte aan WordPress- en WooCommerce-webshops. Ik schreef een webscraper voor productinformatie en maakte productgegevens klaar voor grootschalige imports.
+- **JP van Eesteren** Ik controleerde bedrijfsgegevens aan de hand van KVK-informatie en corrigeerde dubbele of verouderde relaties in het CRM.
 
 ## Projecten op GitHub
 
